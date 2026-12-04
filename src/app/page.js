@@ -9,10 +9,6 @@ export default function UsersPage() {
 
         </h1>
 
-
-        {/* <p className="mt-2 text-gray-500">
-          Test
-        </p> */}
       </header>
 
       <WeatherDisplay />

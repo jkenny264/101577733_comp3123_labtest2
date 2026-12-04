@@ -16,14 +16,6 @@ export default function WeatherDetails() {
         setCity(e.target.value);
     }
 
-    // const onSubmitForm = (e) => {
-    //     e.preventDefault();
-    // }
-
-    // const onResetForm = (e) => {
-    //     e.preventDefault();
-    //     setCity(INITIAL_VALUE);
-    // }   
 
     const [city, setCity] = useState(INITIAL_VALUE);
 
@@ -31,16 +23,12 @@ export default function WeatherDetails() {
     useEffect(() => {
     const fetchWeather = async () => {
         try {
-        // setLoading(true);
-        // setError("");
 
         const data = await getWeather(city);
 
         setWeather(data);
         } catch (error) {
-        // setError("Unable to fetch users. Please try again.");
         } finally {
-        // setLoading(false);
         }
     };
 
@@ -110,16 +98,7 @@ export default function WeatherDetails() {
         <option value="Montreal">Montreal</option>
     </select>
 
-      {/* <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
 
-        {users.map((user) => (
-          <UserCard
-            key={user.id}
-            user={user}
-          />
-        ))}
-
-      </div> */}
     </div>
     );
 }
