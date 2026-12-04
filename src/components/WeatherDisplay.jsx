@@ -89,6 +89,14 @@ export default function WeatherDetails() {
             </span>
         </p>
 
+        
+        <p>
+            Weather Temperature: 
+            <span>
+                {weather.main.temp} °K
+            </span>
+        </p>
+
 
     </div>
 
